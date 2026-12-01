@@ -45,7 +45,12 @@
   <img src="https://img.shields.io/badge/Cobalt%20Strike-3b0a55?style=for-the-badge" />
   <img src="https://img.shields.io/badge/OSINT%20Tools-222222?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Hexstrike%20AI-13e3e6?style=for-the-badge" />
-   <img src="https://img.shields.io/badge/Artex-2e7dfg?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Artex-0096d6?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Shannon-2e7dfg?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/PentAGI-ba0021?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Stryx-4v7dfi?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Cairn-8A2BE2?style=for-the-badge" />
+  
 </p>
 
 ---
